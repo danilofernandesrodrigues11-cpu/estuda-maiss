@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101d36">
+  <title>Estuda+ | Plataforma de Estudos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="loginScreen" class="login-screen">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <div class="brand brand-light"><span class="brand-mark">E+</span><span>ESTUDA+</span></div>
+        <p class="eyebrow">APRENDA. PRATIQUE. EVOLUA.</p>
+        <h1>Seu futuro começa com o conhecimento.</h1>
+        <p class="hero-sub">Uma jornada de estudos organizada, no seu ritmo e com apoio inteligente.</p>
+      </div>
+      <div class="hero-foot">PLATAFORMA DE APRENDIZAGEM</div>
+    </section>
+    <section class="login-panel">
+      <div class="login-box">
+        <div class="brand"><span class="brand-mark">E+</span><span>ESTUDA+</span></div>
+        <p class="eyebrow">BEM-VINDO(A) DE VOLTA</p>
+        <h2>Acesse sua conta</h2><p class="muted">Entre para continuar sua jornada de aprendizagem.</p>
+        <form id="loginForm">
+          <label for="username">Usuário (somente números)</label>
+          <input id="username" inputmode="numeric" pattern="[0-9]+" maxlength="20" placeholder="Digite seu usuário" required>
+          <label for="password">Senha</label>
+          <input id="password" type="password" inputmode="numeric" pattern="[0-9]+" maxlength="20" placeholder="Digite sua senha numérica" required>
+          <button class="primary full" type="submit">Entrar na plataforma <span>→</span></button>
+          <p id="loginError" class="error" aria-live="polite"></p>
+        </form>
+        <div class="demo-note"><strong>Primeiro acesso?</strong><br>Este protótipo cria seu perfil neste dispositivo. Use números como usuário e senha.</div>
+        <p class="login-legal">Protótipo demonstrativo • Seus dados ficam neste navegador.</p>
+      </div>
+    </section>
+  </main>
+
+  <main id="appScreen" class="app-screen hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand brand-light"><span class="brand-mark">E+</span><span>ESTUDA+</span></div>
+      <div class="profile"><div class="avatar" id="avatar">A</div><div><strong id="profileName">Estudante</strong><small>Área do estudante</small></div></div>
+      <nav>
+        <button class="nav-link active" data-view="inicio"><span>⌂</span> Visão geral</button>
+        <button class="nav-link" data-view="disciplinas"><span>▤</span> Disciplinas</button>
+        <button class="nav-link" data-view="materiais"><span>▧</span> Meus conteúdos</button>
+        <button class="nav-link" data-view="questoes"><span>✎</span> Praticar questões</button>
+        <button class="nav-link" data-view="desempenho"><span>◷</span> Meu desempenho</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="tip"><span>✦</span><strong>Um passo de cada vez.</strong><p>A constância transforma esforço em resultado.</p></div><button id="logoutBtn" class="nav-link logout"><span>↪</span> Sair da conta</button></div>
+    </aside>
+    <section class="workspace">
+      <header class="topbar"><button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button><div><small id="todayLabel">ÁREA DE ESTUDOS</small><strong id="pageTitle">Visão geral</strong></div><div class="top-actions"><span class="online-dot"></span><span>Ambiente de estudos</span><div class="avatar small-avatar" id="topAvatar">A</div></div></header>
+      <div id="view" class="view"></div>
+      <footer>ESTUDA+ <span>•</span> Seu conhecimento, seu caminho.</footer>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body></html>
